@@ -85,3 +85,5 @@ Omni-Glass/
       README.md          # Module documentation
     shared/              # Cross-cutting utilities and types
 ```
+
+@AGENTS.md
